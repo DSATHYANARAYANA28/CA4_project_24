@@ -1,0 +1,12 @@
+[{
+  "_id": "pending",
+  "count": 2
+},
+{
+  "_id": "blocked",
+  "count": 2
+},
+{
+  "_id": "accepted",
+  "count": 6
+}]
